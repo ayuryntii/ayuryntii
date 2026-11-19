@@ -11,21 +11,21 @@
   
   <!-- SLEEK ROLE & SPECIALIZATION TYPING SVG -->
   <p align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&pause=1200&color=60A5FA&center=true&vCenter=true&width=800&height=35&lines=Cybersecurity+Specialist+•+AppSec+%26+SOC+Intelligence;Security+Engineer+•+Defensive+Architecture;Distributed+Systems+%26+Secure+Protocols" alt="Specializations" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&pause=1200&color=60A5FA&center=true&vCenter=true&width=800&height=35&lines=Software+%26+Security+Developer;Application+Security+(AppSec)+•+Threat+Monitoring;Backend+Systems+•+Distributed+Protocols" alt="Specializations" />
   </p>
 
   <!-- PROFESSIONAL BADGES -->
   <p align="center">
     <a href="mailto:ayuu.riantii25@gmail.com">
-      <img src="https://img.shields.io/badge/Security_Focus-AppSec_%26_SOC-1D4ED8?style=flat-square&logo=shield&logoColor=white" />
+      <img src="https://img.shields.io/badge/Focus-AppSec_%26_Defensive_Systems-1D4ED8?style=flat-square&logo=shield&logoColor=white" />
     </a>
     &nbsp;
     <a href="https://linkedin.com/in/ayuryntii">
-      <img src="https://img.shields.io/badge/Architecture-Zero_Trust_%26_IAM-2563EB?style=flat-square&logo=keycloak&logoColor=white" />
+      <img src="https://img.shields.io/badge/Architecture-IAM_%26_Access_Control-2563EB?style=flat-square&logo=auth0&logoColor=white" />
     </a>
     &nbsp;
     <a href="https://github.com/ayuryntii">
-      <img src="https://img.shields.io/badge/Defense-ML_Anomaly_Detection-3B82F6?style=flat-square&logo=snort&logoColor=white" />
+      <img src="https://img.shields.io/badge/Defense-ML_Anomaly_Detection-3B82F6?style=flat-square&logo=python&logoColor=white" />
     </a>
   </p>
 </div>
@@ -37,30 +37,30 @@
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/assets/land.gif" width="200" alt="Tech Animation" />
 
 ```yaml
-Operator    : Ayu Rianti
-Role        : Cybersecurity Specialist & Secure Systems Engineer
-Core Focus  : Application Security (AppSec), Threat Intelligence & SOC Architecture
-Specialties : ML-Based Anomaly Detection, Cryptographic Protocols, IAM / RBAC Hardening
-Networking  : Socket-Level P2P Architectures, Concurrency Defense & Race Mitigation
-Philosophy  : "Engineering Resilient Software Ecosystems through Proactive Security"
+Name        : Ayu Rianti
+Domain      : Software Engineering & Application Security (AppSec)
+Core Focus  : Secure Backend Architecture, Threat Monitoring & Network Systems
+Key Areas   : Defensive Programming, IAM / RBAC, Cryptography, Anomaly Detection
+Networking  : Socket Programming, Peer-to-Peer Protocols & Concurrency Handling
+Philosophy  : "Building secure, reliable, and scalable software through proactive design"
 ```
 
 ---
 
-<!-- ==================== SECURITY & DEFENSIVE TOOLKIT ==================== -->
+<!-- ==================== SECURITY & DEFENSIVE TOOLKIT (LENGKAP) ==================== -->
 <h3 align="center">🛠️ Technical Ecosystem & Security Stack</h3>
 
 <div align="center">
 
-| 🛡️ Cybersecurity & Defensive Core | 🔐 Backend & Secure Systems | 🗄️ Database & Distributed Cache |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=kali,linux,ubuntu,bash,py,cpp,go,docker&theme=dark&perline=4" /> | <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,nextjs,laravel,php,tailwind,bootstrap&theme=dark&perline=4" /> | <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,sqlite&theme=dark&perline=5" /> |
+| 💻 Core Languages & Systems | 🌐 Web, Backend & Frameworks |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=py,ts,js,go,php,cs,kotlin,bash,linux,ubuntu&theme=dark&perline=5" /> | <img src="https://skillicons.dev/icons?i=nestjs,nextjs,react,vue,laravel,express,flask,tailwind,bootstrap,vite&theme=dark&perline=5" /> |
 
 <br/>
 
-| ⚡ Concurrency & Messaging | 🛠️ Tooling, Forensics & DevSecOps | 📱 Mobile Telemetry |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=rabbitmq,express,react,vite&theme=dark&perline=4" /> | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,trello&theme=dark&perline=5" /> | <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart&theme=dark&perline=4" /> |
+| 🗄️ Database, Caching & Messaging | 🛠️ Security, Tooling & DevOps |
+| :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,sqlite,prisma,rabbitmq&theme=dark&perline=4" /> | <img src="https://skillicons.dev/icons?i=kali,docker,git,github,postman,vscode,androidstudio&theme=dark&perline=4" /> |
 
 </div>
 
@@ -110,17 +110,17 @@ Philosophy  : "Engineering Resilient Software Ecosystems through Proactive Secur
 
 <!-- ==================== SECURITY ARCHITECTURE MATRIX ==================== -->
 <details>
-<summary><b>🔍 View Security Implementation Highlights</b></summary>
+<summary><b>🔍 View Engineering & Implementation Highlights</b></summary>
 <br/>
 
 | Repository | Focus Domain | Key Engineering & Security Highlights |
 | :--- | :--- | :--- |
-| **`sentinelAD`** | Cyber Defense & AI | Machine Learning (Isolation Forest) for network anomaly early warning, WebSocket telemetry & automated firewall isolation. |
-| **`NexCore-SOC-Intelligence`** | SOC Operations | High-fidelity SOC command center, live threat monitoring platform, and telemetry analytics dashboard. |
-| **`NexCore-Auth-Shield`** | IAM & Zero-Trust | Hardened JWT token rotation, role-based access control (RBAC), and Cyber HUD identity dashboard built on NestJS. |
-| **`CyberEncryptor`** | Cryptography | Multi-algorithm encryption engine (Caesar, Vigenere, XOR) with batch file processing and HUD visualizer. |
-| **`P2P-Distributed-Indexing`** | Network Protocols | Socket-level peer-to-peer networking, decentralized node discovery, and fault-tolerant file indexing. |
-| **`RabbitMQ-RaceGuard`** | Concurrency Defense | Distributed message queues as mutual exclusion to eliminate high-volume database race conditions. |
+| **`sentinelAD`** | Cyber Defense & AI | Deteksi anomali jaringan berbasis Machine Learning (*Isolation Forest*) dengan integrasi telemetri WebSocket dan isolasi IP otomatis. |
+| **`NexCore-SOC-Intelligence`** | Threat Monitoring | Platform pemantauan aktivitas keamanan dan logging insiden terpusat berbasis Laravel & Tailwind. |
+| **`NexCore-Auth-Shield`** | Identity & Access (IAM) | Layanan autentikasi aman dengan arsitektur JWT, Role-Based Access Control (RBAC), dan API security pada NestJS. |
+| **`CyberEncryptor`** | Cryptography | Implementasi multi-algoritma cipher (Caesar, Vigenere, XOR) untuk enkripsi teks dan pemrosesan batch file. |
+| **`P2P-Distributed-Indexing`** | Network Protocols | Protokol jaringan peer-to-peer terdesentralisasi, penemuan node real-time, dan pengindeksan file berbasis socket. |
+| **`RabbitMQ-RaceGuard`** | Concurrency Defense | Implementasi antrean pesan RabbitMQ sebagai mekanisme *mutual exclusion* untuk mencegah *race condition* transaksi database. |
 
 </details>
 
@@ -146,7 +146,7 @@ Philosophy  : "Engineering Resilient Software Ecosystems through Proactive Secur
 ---
 
 <!-- ==================== CONTACT & FOOTER ==================== -->
-<h3 align="center">✉️ Secure Communication Channels</h3>
+<h3 align="center">✉️ Get In Touch</h3>
 <p align="center">
   <a href="mailto:ayuu.riantii25@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" height="38" />
