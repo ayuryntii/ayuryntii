@@ -140,7 +140,7 @@ Philosophy  : "Building secure, reliable, and scalable software through proactiv
 
 <div align="center">
   <!-- Top Languages Card -->
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayuryntii&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=94A3B8&langs_count=6" alt="Top Languages" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayuryntii&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=94A3B8&langs_count=6&size_weight=0.5&count_weight=0.5&hide=php,blade,html,css,scss&exclude_repo=SmartStore,Cirebon-GeoData,SkillPath-AI,Hotel-reservation-system,ScholarAyy-academic-guidance,PortoAyy-SystemCore,QR-Attendance-UMC,StudAyy-CoreSystem,WinPOS-Inventory-Desktop,WinCalc-Desktop,agromukti,Cyber-Task-Force,NexCore-Analytics,ayuryntii" alt="Top Languages" />
 </div>
 
 ---
