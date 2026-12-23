@@ -130,8 +130,8 @@ Philosophy  : "Building secure, reliable, and scalable software through proactiv
 <h3 align="center">📊 Activity & Engineering Metrics</h3>
 
 <div align="center">
-  <!-- GitHub Stats Card: Rank & Zero Metrics disembunyikan agar tampilan bersih dan profesional -->
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayuryntii&show_icons=true&hide_border=true&hide_rank=true&hide=issues,prs&bg_color=0D1117&title_color=3B82F6&icon_color=60A5FA&text_color=94A3B8&count_private=true" alt="GitHub Stats" />
+  <!-- GitHub Stats Card: All-time commits + private contributions + faster cache refresh -->
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ayuryntii&show_icons=true&hide_border=true&hide_rank=true&hide=issues,prs&include_all_commits=true&count_private=true&cache_seconds=1800&bg_color=0D1117&title_color=3B82F6&icon_color=60A5FA&text_color=94A3B8" alt="GitHub Stats" />
   <!-- GitHub Streak Card -->
   <img width="49%" src="https://streak-stats.demolab.com?user=ayuryntii&hide_border=true&background=0D1117&stroke=3B82F6&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="GitHub Streak" />
 </div>
@@ -140,7 +140,7 @@ Philosophy  : "Building secure, reliable, and scalable software through proactiv
 
 <div align="center">
   <!-- Top Languages Card -->
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayuryntii&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=94A3B8&langs_count=6&size_weight=0.5&count_weight=0.5&hide=php,blade,html,css,scss&exclude_repo=SmartStore,Cirebon-GeoData,SkillPath-AI,Hotel-reservation-system,ScholarAyy-academic-guidance,PortoAyy-SystemCore,QR-Attendance-UMC,StudAyy-CoreSystem,WinPOS-Inventory-Desktop,WinCalc-Desktop,agromukti,Cyber-Task-Force,NexCore-Analytics,ayuryntii" alt="Top Languages" />
+  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayuryntii&layout=compact&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=94A3B8&langs_count=6&size_weight=0.5&count_weight=0.5&hide=php,blade,html,css,scss&exclude_repo=SmartStore,Cirebon-GeoData,SkillPath-AI,Hotel-reservation-system,ScholarAyy-academic-guidance,PortoAyy-SystemCore,QR-Attendance-UMC,StudAyy-CoreSystem,WinPOS-Inventory-Desktop,WinCalc-Desktop,agromukti,Cyber-Task-Force,NexCore-Analytics,ayuryntii&cache_seconds=1800" alt="Top Languages" />
 </div>
 
 ---
